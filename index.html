@@ -369,19 +369,16 @@ document.querySelectorAll('.js-call').forEach(function(a){a.href='tel:+'+PHONE;}
 document.querySelectorAll('.js-wa').forEach(function(a){a.href='https://wa.me/'+PHONE;a.target='_blank';a.rel='noopener';});
 </script>
 <script>
-  window.addEventListener('load', function() {
-    jQuery('[href*="tel:"]').click(function() {
-      gtag('event', 'conversion', {
-        'send_to': 'AW-18610601336/yX4GCLabqcQdEPj6nKpF'
-      });
+document.addEventListener('click', function(e){
+  var a = e.target.closest('a');
+  if(!a) return;
+  var h = a.getAttribute('href') || '';
+  if(h.indexOf('tel:') === 0 || h.indexOf('wa.me') > -1){
+    gtag('event', 'conversion', {
+      'send_to': 'AW-18610601336/yX4GCLabqcQdEPj6nKpF'
     });
-
-    jQuery('[href*="wa.me"]').click(function() {
-      gtag('event', 'conversion', {
-        'send_to': 'AW-18610601336/yX4GCLabqcQdEPj6nKpF'
-      });
-    });
-  });
+  }
+});
 </script>
 </body>
 </html>
