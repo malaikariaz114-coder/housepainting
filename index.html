@@ -6,6 +6,12 @@
 <title>صباغة ودهان المنازل والشقق | خبرة أكثر من 10 سنوات | لمسة فن للدهانات</title>
 <meta name="description" content="صباغة ودهان المنازل والشقق بخبرة تزيد عن 10 سنوات: دهان الجدران الداخلية والخارجية، تجديد الألوان القديمة ومعالجة التشققات قبل الطلاء. تشطيب نظيف وأسعار مناسبة. اتصل 0510850282">
 <!-- Google Ads / GTM: ضع الكود هنا -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KBPQQBBH"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 <link rel="preload" as="image" href="painter-interior.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -362,16 +368,20 @@ var PHONE='966510850282';
 document.querySelectorAll('.js-call').forEach(function(a){a.href='tel:+'+PHONE;});
 document.querySelectorAll('.js-wa').forEach(function(a){a.href='https://wa.me/'+PHONE;a.target='_blank';a.rel='noopener';});
 </script>
-<!-- Google Ads conversion (call + WhatsApp): ضع AW ID و label ثم احذف علامات التعليق
 <script>
-document.addEventListener('click', function (e) {
-  var a = e.target.closest('a'); if (!a) return;
-  var h = a.getAttribute('href') || '';
-  if (h.indexOf('tel:') === 0 || h.indexOf('wa.me') > -1) {
-    gtag('event', 'conversion', {'send_to': 'AW-XXXXXXXXX/XXXXXXXX'});
-  }
-});
+  window.addEventListener('load', function() {
+    jQuery('[href*="tel:"]').click(function() {
+      gtag('event', 'conversion', {
+        'send_to': 'AW-18610601336/yX4GCLabqcQdEPj6nKpF'
+      });
+    });
+
+    jQuery('[href*="wa.me"]').click(function() {
+      gtag('event', 'conversion', {
+        'send_to': 'AW-18610601336/yX4GCLabqcQdEPj6nKpF'
+      });
+    });
+  });
 </script>
--->
 </body>
 </html>
